@@ -749,3 +749,132 @@ section[id], main { scroll-margin-top: 16px; }
   .page-top { padding: 28px 0; }
   .legal { padding: 88px 0 120px; }
 }
+
+/* =========================================================================
+   GET INVOLVED page — "01C · Get Involved" desktop MlTpF / mobile KHmxz
+   ========================================================================= */
+.site-top { background: var(--night); color: var(--white); padding: 12px 0; }
+.site-top .nav { padding-right: 20px; }
+.nav__links a[aria-current="page"] { background: rgba(255,255,255,.14); }
+
+.gi-intro { padding-top: 48px; }
+.gi-intro__row { display: flex; flex-direction: column; gap: 24px; }
+.gi-intro__title { font-size: 52px; line-height: 1; letter-spacing: -1.9px; font-weight: 400; }
+.gi-intro__lead { display: flex; flex-direction: column; gap: 24px; }
+.gi-intro__lead > p { font-size: 20px; line-height: 1.5; color: var(--body); }
+.gi-jump { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+.gi-chip {
+  display: inline-flex; align-items: center; gap: 8px;
+  height: 48px; padding: 0 18px; border-radius: 100px;
+  box-shadow: inset 0 0 0 1.5px var(--ink);
+  font-size: 17px; line-height: 22px; font-weight: 500;
+  transition: background-color .2s ease, color .2s ease;
+}
+.gi-chip:hover { background: var(--ink); color: var(--white); }
+.gi-chip .ico { width: 18px; height: 18px; }
+.gi-intro__photo {
+  margin-top: 24px; width: 100%; height: 260px;
+  object-fit: cover; object-position: 55% center; border-radius: 12px;
+}
+
+.gi-consent { padding: 56px 0 72px; scroll-margin-top: 16px; }
+.gi-consent .wrap { padding-inline: 16px; }
+.gi-consent__card {
+  display: flex; flex-direction: column; gap: 20px;
+  background: var(--card); border-radius: 20px; padding: 32px 20px;
+}
+.gi-consent__copy { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
+.gi-consent__title { font-size: 36px; line-height: 1.1; letter-spacing: -1px; font-weight: 400; }
+.gi-consent__body { font-size: 19px; line-height: 1.55; color: var(--body); }
+.gi-needs { display: flex; flex-direction: column; gap: 10px; }
+.gi-needs__lead { font-size: 19px; font-weight: 500; }
+.gi-needs ul { display: flex; flex-direction: column; gap: 10px; }
+.gi-needs li { display: flex; gap: 10px; font-size: 18px; line-height: 1.4; color: var(--body); }
+.gi-needs .ico { color: var(--oxblood); margin-top: 2px; }
+.gi-consent .cta { width: 100%; }
+.gi-consent__q { font-size: 17px; line-height: 1.5; color: var(--body); }
+.gi-consent__q a, .gi-work__email a {
+  text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;
+}
+.gi-consent__q a { color: var(--ink); }
+.gi-consent__q a:hover, .gi-work__email a:hover { text-decoration-thickness: 2px; }
+.gi-consent__photo { width: 100%; height: 340px; object-fit: cover; border-radius: 12px; }
+
+.gi-work { background: var(--night); color: var(--white); padding: 72px 0 56px; }
+.gi-work .wrap { display: flex; flex-direction: column; gap: 32px; }
+.gi-work__head { display: flex; flex-direction: column; gap: 20px; }
+.gi-work__title { font-size: 40px; line-height: 1.1; letter-spacing: -1.2px; font-weight: 400; }
+.gi-work__body { font-size: 20px; line-height: 1.5; color: rgba(255,255,255,.88); }
+.gi-work__cols { display: flex; flex-direction: column; gap: 32px; }
+.gi-work__col {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 16px;
+  padding-top: 32px; border-top: 1px solid rgba(255,255,255,.3);
+  scroll-margin-top: 16px;
+}
+.gi-work__icon { width: 32px; height: 32px; stroke-width: 1.75; }
+.gi-work__name { font-size: 26px; line-height: 1.2; font-weight: 400; }
+.gi-work__desc { font-size: 18px; line-height: 1.55; color: rgba(255,255,255,.88); }
+.gi-work .cta { width: 100%; }
+.gi-work__email {
+  display: flex; align-items: center; gap: 12px;
+  padding-top: 32px; border-top: 1px solid rgba(255,255,255,.3);
+  font-size: 22px; line-height: 1.3; overflow-wrap: anywhere;
+}
+.gi-work__email .ico { width: 26px; height: 26px; }
+
+@media (min-width: 768px) {
+  .site-top { padding: 20px 0; }
+  .site-top .nav { padding-right: var(--gutter); }
+
+  .gi-intro { padding-top: 72px; }
+  .gi-intro__title { font-size: 72px; letter-spacing: -2.6px; }
+  .gi-intro__lead > p { font-size: 22px; }
+  .gi-jump { flex-direction: row; flex-wrap: wrap; gap: 12px; }
+  .gi-intro__photo { margin-top: 32px; height: 400px; border-radius: 16px; }
+
+  .gi-consent { padding: 96px 0; }
+  .gi-consent .wrap { padding-inline: var(--gutter); }
+  .gi-consent__card { padding: 48px; gap: 40px; border-radius: 24px; }
+  .gi-consent__title { font-size: 48px; letter-spacing: -1.4px; }
+  .gi-consent__body { font-size: 21px; }
+  .gi-needs__lead { font-size: 20px; }
+  .gi-needs li { font-size: 20px; }
+  .gi-consent .cta { width: auto; }
+  .gi-consent__q { font-size: 18px; }
+  .gi-consent__photo { height: 460px; border-radius: 16px; }
+
+  .gi-work { padding: 96px 0 80px; }
+  .gi-work .wrap { gap: 48px; }
+  .gi-work__title { font-size: 56px; letter-spacing: -1.7px; }
+  .gi-work__body { font-size: 22px; max-width: 720px; }
+  .gi-work__name { font-size: 30px; }
+  .gi-work__desc { font-size: 20px; }
+  .gi-work .cta { width: auto; }
+  .gi-work__email { font-size: 30px; padding-top: 40px; }
+  .gi-work__email .ico { width: 30px; height: 30px; }
+}
+
+@media (min-width: 1200px) {
+  .site-top { padding: 20px 0; }
+
+  .gi-intro { padding-top: 88px; }
+  .gi-intro__row { flex-direction: row; gap: 80px; }
+  .gi-intro__title { flex: none; width: 520px; font-size: 88px; letter-spacing: -3.2px; }
+  .gi-intro__lead { flex: 1; gap: 28px; max-width: 680px; }
+  .gi-intro__lead > p { font-size: 24px; }
+  .gi-intro__photo { margin-top: 56px; height: auto; aspect-ratio: 1280 / 540; }
+
+  .gi-consent { padding: 120px 0; }
+  .gi-consent__card { flex-direction: row; align-items: center; gap: 64px; padding: 64px; }
+  .gi-consent__copy { flex: 1; gap: 24px; }
+  .gi-consent__title { font-size: 56px; letter-spacing: -1.7px; }
+  .gi-consent__body { font-size: 22px; }
+  .gi-consent__photo { flex: none; width: 500px; height: 600px; }
+
+  .gi-work { padding: 120px 0 96px; }
+  .gi-work .wrap { gap: 56px; }
+  .gi-work__head { gap: 24px; }
+  .gi-work__title { font-size: 64px; letter-spacing: -1.9px; }
+  .gi-work__cols { flex-direction: row; gap: 96px; padding-top: 40px; border-top: 1px solid rgba(255,255,255,.3); }
+  .gi-work__col { flex: 1; padding-top: 0; border-top: 0; gap: 20px; }
+}
